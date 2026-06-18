@@ -1,0 +1,267 @@
+Build a premium fantasy-themed "Worlds" page for the Fire & Fantasy website.
+
+This page acts as the gateway into the various universes that inspire the recipes.
+
+The goal is to make visitors feel like they are choosing a world to explore, not simply selecting a category.
+
+The visual style should feel like opening an ancient map and choosing a destination for your next adventure.
+
+Inspired by:
+
+Lord of the Rings
+Skyrim
+The Witcher
+RuneScape
+Medieval maps
+Fantasy taverns
+Adventure journals
+
+Avoid:
+
+Modern SaaS styling
+Flat design
+Generic category pages
+Bright colours
+Cartoon aesthetics
+
+Hero Section
+
+Full-width hero section.
+
+Background:
+
+A dark fantasy map with subtle firelight, parchment textures and medieval cartography details.
+
+Content:
+
+Heading:
+
+"Explore the Worlds"
+
+Subheading:
+
+"Discover recipes inspired by legendary realms, forgotten kingdoms and distant galaxies."
+
+Buttons:
+
+View All Recipes
+Random Adventure
+
+World Selection Section
+
+Large parchment section with a grid of world cards.
+
+Desktop:
+
+3 cards per row.
+
+Each card should contain:
+
+Large immersive image
+World logo or icon
+World name
+Short description
+Recipe count
+Hover animation
+
+Cards should feel clickable and cinematic.
+
+Examples:
+
+Lord of the Rings
+
+Description:
+"Hobbit feasts, Elven bread, tavern meals and fireside cooking from Middle-earth."
+
+RuneScape
+
+Description:
+"Cook your way from shrimp to sharks with recipes inspired by Gielinor."
+
+Skyrim
+
+Description:
+"Nordic stews, sweet rolls, mead and rugged wilderness cooking."
+
+The Witcher
+
+Description:
+"Monster hunter meals, tavern food and medieval-inspired recipes."
+
+Star Wars
+
+Description:
+"Foods from across the galaxy, from Blue Milk to outer-rim feasts."
+
+World of Warcraft
+
+Description:
+"Recipes from Azeroth, tavern classics and faction favourites."
+
+Interactive World Cards
+
+On hover:
+
+Slight lift effect
+Ember glow around border
+Dark image overlay fades slightly
+Show "Enter World" button
+
+Cards should feel like selecting a destination on an adventure map.
+
+Featured World Section
+
+Below the world grid.
+
+Large showcase card.
+
+Example:
+
+Featured World:
+Lord of the Rings
+
+Large cinematic image.
+
+Include:
+
+World description
+Number of recipes
+Featured recipes
+Explore World button
+
+This section should rotate in future.
+
+World Statistics Section
+
+Dark section.
+
+Display:
+
+Worlds Available
+6
+
+Recipes Available
+134
+
+Fantasy Recipes
+95
+
+Historical Recipes
+39
+
+Displayed using medieval-inspired stat cards.
+
+Popular Recipes Across All Worlds
+
+Parchment section.
+
+Recipe cards displaying:
+
+Image
+Title
+World
+Cook Time
+
+Example:
+
+Lembas Bread
+RuneScape Lobster
+Skyrim Sweet Rolls
+Honey Cakes
+Butterbeer
+Blue Milk Pie
+
+Desktop layout:
+
+3-4 cards per row.
+
+Random Adventure Section
+
+Dark feature banner.
+
+Contains:
+
+Heading:
+
+"Unsure Where To Begin?"
+
+Button:
+
+"Take Me Somewhere Unexpected"
+
+When implemented later, this button will take the user to a random recipe.
+
+Visuals:
+
+Compass
+Map
+Firelight
+Adventure aesthetic
+
+Footer
+
+Same styling as the rest of the site.
+
+Include:
+
+Logo
+Navigation
+Newsletter signup
+Social links
+
+Colour Palette
+
+Background:
+#0F0F0F
+
+Dark Surface:
+#1A1A1A
+
+Parchment:
+#DCC89F
+
+Aged Parchment:
+#C8B186
+
+Ember Accent:
+#D97706
+
+Fire Accent:
+#EA580C
+
+Forest Accent:
+#3F5E3A
+
+Text Light:
+#F5EBD7
+
+Text Dark:
+#2A241A
+
+Fonts
+
+Headings:
+Cinzel
+
+Body:
+Lora
+
+UI:
+Inter
+
+Technology Requirements
+
+React
+TypeScript
+TailwindCSS
+
+Create reusable components:
+
+WorldCard
+FeaturedWorld
+WorldStats
+RecipeCard
+ParchmentSection
+AdventureBanner
+
+The final page should feel like choosing which fantasy realm to journey into before discovering its recipes.
